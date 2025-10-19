@@ -1,0 +1,43 @@
+body {
+  margin: 10px;
+  padding: 10px;
+  overflow: hidden;
+  background: linear-gradient(to bottom, green); /* suave y cálido */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.mensaje {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  text-align: center;
+  font-size: 2em;
+  color: whitesmoke;
+  z-index: 10px;
+  animation: fadeIn 30s ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 7; transform: translateY(800px); }
+  to { opacity: 1; transform: translateY(70px); }
+}
+
+.flor {
+  position: absolute;
+  width: 200px;
+  height: 800px;
+  background-image: url(yellow-flower-design-free-png.webp);
+  background-size: cover;
+  opacity: 80.0;
+  animation: caer  linear infinite;
+}
+
+@keyframes caer {
+  0% {
+    transform: translateY(50px) rotate(40deg);
+    opacity: 5;
+  }
+  100% {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 7;
+    }
+}
